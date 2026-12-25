@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NovaCart — thoughtful finds for everyday life.">
+
+    <title>NovaCart | Shop Better, Live Brighter</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        <marquee direction="right" scrollamount="8">
+            A little something for you  enjoy free delivery on orders over Rs. 5,000
+        </marquee>
+    </div>
+
+
+    <header class="site-header">
+
+        <div class="container nav-wrap">
+
+            <a class="brand" href="#home" aria-label="NovaCart home">
+                <span class="brand-mark">N</span>
+                nova<span>cart.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <i></i>
+                <i></i>
+                <i></i>
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#shop">Shop</a>
+                <a class="nav-link" href="#categories">Categories</a>
+                <a class="nav-link" href="#about">About</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn search-open" id="searchOpen" aria-label="Search">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="10.8" cy="10.8" r="6.8"/>
+                        <path d="m16 16 5 5"/>
+                    </svg>
+                </button>
+
+                <button class="icon-btn" id="accountOpen" aria-label="Account">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="8" r="3.5"/>
+                        <path d="M4.8 20c.7-3.4 3.2-5.2 7.2-5.2s6.5 1.8 7.2 5.2"/>
+                    </svg>
+                </button>
+
+                <button class="icon-btn heart-nav" id="wishlistOpen" aria-label="Wishlist">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20.5 8.8c0 5-8.5 10-8.5 10s-8.5-5-8.5-10a4.5 4.5 0 0 1 8.5-2.1 4.5 4.5 0 0 1 8.5 2.1Z"/>
+                    </svg>
+                    <span class="count-badge" id="wishlistCount">0</span>
+                </button>
+
+                <button class="icon-btn cart-nav" id="cartOpen" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/>
+                        <circle cx="10" cy="20" r="1.2"/>
+                        <circle cx="18" cy="20" r="1.2"/>
+                    </svg>
+                    <span class="count-badge" id="cartCount">0</span>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="search-bar" id="searchBar">
+
+            <div class="container search-inner">
+
+                <svg viewBox="0 0 24 24">
+                    <circle cx="10.8" cy="10.8" r="6.8"/>
+                    <path d="m16 16 5 5"/>
+                </svg>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search for anything..."
+                    aria-label="Search products"
+                >
+
+                <button id="searchClose" class="close-search">✕</button>
+
+            </div>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="container hero-grid">
+
+                <div class="hero-copy">
+
+                    <span class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        YOUR EVERYDAY, UPGRADED
+                    </span>
+
+                    <h1>
+                        Find your next<br>
+                        <em>favourite thing.</em>
+                    </h1>
+
+                    <p>
+                        Thoughtful picks, lovely details, and little upgrades that make every day feel special.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#shop" class="btn btn-primary">
+                            Explore collection <span>↗</span>
+                        </a>
+
+                        <a href="#categories" class="text-link">
+                            Browse categories <span>→</span>
+                        </a>
+
+                    </div>
+
+                    <div class="hero-proof">
+
+                        <div class="avatar-stack">
+                            <span>☺</span>
+                            <span>✦</span>
+                            <span>♡</span>
+                        </div>
+
+                        <div>
+                            <strong>Loved by 2,000+ shoppers</strong>
+                            <small>Good finds. Happy homes.</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="hero-blob"></div>
+
+                    <img
+                        class="hero-image"
+                        src="https://plus.unsplash.com/premium_photo-1683121271931-669e09a55414?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        alt="Beautiful lifestyle shopping collection"
+                    >
+
+                    <div class="floating-note note-top">
+                        <span class="note-icon">✦</span>
+                        <span>
+                            <b>Curated for you</b>
+                            <small>Fresh finds every week</small>
+                        </span>
+                    </div>
+
+                    <div class="floating-note note-bottom">
+                        <span class="note-spark">♡</span>
+                        <span>
+                            <b>Little things, big joy</b>
+                            <small>Make it yours</small>
+                        </span>
+                    </div>
+
+                    <span class="hero-stamp">
+                        NEW<br>
+                        SEASON
+                    </span>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="trust-strip">
+
+            <div class="container trust-grid">
+
+                <div>
+                    <span class="trust-icon">♧</span>
+                    <span>
+                        <b>Quality picks</b>
+                        <small>Chosen with care</small>
+                    </span>
+                </div>
+
+                <div>
+                    <span class="trust-icon">↗</span>
+                    <span>
+                        <b>Easy delivery</b>
+                        <small>To your doorstep</small>
+                    </span>
+                </div>
+
+                <div>
+                    <span class="trust-icon">♡</span>
+                    <span>
+                        <b>Made for you</b>
+                        <small>A little joy in every order</small>
+                    </span>
+                </div>
+
+                <div>
+                    <span class="trust-icon">☏</span>
+                    <span>
+                        <b>Here to help</b>
+                        <small>Friendly support</small>
+                    </span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section categories-section" id="categories">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">A WORLD OF GOOD FINDS</span>
+                        <h2>Shop by <em>category</em></h2>
+                    </div>
+
+                    <p>
+                        Explore the little things that<br>
+                        make a big difference.
+                    </p>
+
+                </div>
+
+                <div class="category-grid">
+
+                    <button class="category-card category-large" data-category="Home">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                            alt="Home and living"
+                        >
+
+                        <span class="category-overlay">
+                            <small>01 — COMFORT & STYLE</small>
+                            <b>Home & Living</b>
+                            <i>Explore collection ↗</i>
+                        </span>
+
+                    </button>
+
+                    <button class="category-card" data-category="Fashion">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1763069228076-c7e3995e1769?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                            alt="Fashion"
+                        >
+
+                        <span class="category-overlay">
+                            <small>02 — YOUR STYLE</small>
+                            <b>Fashion</b>
+                            <i>Explore collection ↗</i>
+                        </span>
+
+                    </button>
+
+                    <button class="category-card" data-category="Tech">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1624823183493-ed5832f48f18?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                            alt="Tech accessories"
+                        >
+
+                        <span class="category-overlay">
+                            <small>03 — SMART PICKS</small>
+                            <b>Tech & Gadgets</b>
+                            <i>Explore collection ↗</i>
+                        </span>
+
+                    </button>
+
+                    <button class="category-card" data-category="Beauty">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                            alt="Beauty products"
+                        >
+
+                        <span class="category-overlay">
+                            <small>04 — FEEL GOOD</small>
+                            <b>Beauty</b>
+                            <i>Explore collection ↗</i>
+                        </span>
+
+                    </button>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section shop-section" id="shop">
+
+            <div class="container">
+
+                <div class="section-heading shop-heading">
+
+                    <div>
+                        <span class="eyebrow">THE GOOD STUFF</span>
+                        <h2>Our <em>favourites</em></h2>
+                        <p class="heading-sub">A few things we think you'll love.</p>
+                    </div>
+
+                    <a href="#shop" class="text-link" id="viewAll">
+                        View all products <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="shop-toolbar">
+
+                    <div class="filter-pills" id="filterPills">
+
+                        <button class="filter-pill active" data-filter="All">
+                            All products
+                        </button>
+
+                        <button class="filter-pill" data-filter="Home">
+                            Home & Living
+                        </button>
+
+                        <button class="filter-pill" data-filter="Fashion">
+                            Fashion
+                        </button>
+
+                        <button class="filter-pill" data-filter="Tech">
+                            Tech
+                        </button>
+
+                        <button class="filter-pill" data-filter="Beauty">
+                            Beauty
+                        </button>
+
+                    </div>
+
+                    <select id="sortSelect" aria-label="Sort products">
+
+                        <option value="featured">Sort: Featured</option>
+                        <option value="low">Price: Low to high</option>
+                        <option value="high">Price: High to low</option>
+                        <option value="rating">Top rated</option>
+
+                    </select>
+
+                </div>
+
+                <div class="product-grid" id="productGrid"></div>
+
+                <div class="empty-state" id="emptyState" hidden>
+
+                    <span>⌕</span>
+                    <h3>No products found</h3>
+                    <p>Try another search or category.</p>
+
+                    <button class="btn btn-outline" id="clearFilters">
+                        Clear filters
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="promo-section">
+
+            <div class="container promo-wrap">
+
+                <div class="promo-copy">
+
+                    <span class="eyebrow">A SMALL THANK YOU</span>
+
+                    <h2>
+                        Good things<br>
+                        come <em>your way.</em>
+                    </h2>
+
+                    <p>
+                        Make room for something lovely. Sign up and get 10% off your first order.
+                    </p>
+
+                    <form id="newsletterForm" class="newsletter-form">
+
+                        <input
+                            type="email"
+                            id="newsletterEmail"
+                            placeholder="Your email address"
+                            required
+                        >
+
+                        <button type="submit" aria-label="Subscribe">
+                            →
+                        </button>
+
+                    </form>
+
+                    <small class="newsletter-note" id="newsletterMessage">
+                        No spam. Just the good stuff.
+                    </small>
+
+                </div>
+
+                <div class="promo-image-wrap">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85"
+                        alt="Curated lifestyle collection"
+                    >
+
+                    <div class="promo-circle">
+                        10%
+                        <small>OFF</small>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section about-section" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-art">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=85"
+                        alt="Thoughtfully curated shopping"
+                    >
+
+                    <span class="about-tag">
+                        A LITTLE MORE<br>
+                        THOUGHTFUL ✦
+                    </span>
+
+                </div>
+
+                <div class="about-copy">
+
+                    <span class="eyebrow">HELLO, NICE TO MEET YOU</span>
+
+                    <h2>
+                        Shopping should feel<br>
+                        <em>like finding a gem.</em>
+                    </h2>
+
+                    <p>
+                        At NovaCart, we believe the best finds aren't always the biggest ones. They're the pieces that fit your life, bring a smile, and make ordinary moments feel a bit more special.
+                    </p>
+
+                    <p>
+                        So take your time, look around, and find something that's just right for you.
+                    </p>
+
+                    <a href="#shop" class="btn btn-primary">
+                        Find your favourite <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="bottom-cta">
+
+            <div class="container bottom-cta-inner">
+
+                <div>
+                    <span class="eyebrow">READY WHEN YOU ARE</span>
+
+                    <h2>
+                        Your next favourite is<br>
+                        <em>just a click away.</em>
+                    </h2>
+                </div>
+
+                <a href="#shop" class="btn btn-light">
+                    Start exploring <span>↗</span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand-col">
+
+                <a class="brand footer-brand" href="#home">
+                    <span class="brand-mark">N</span>
+                    nova<span>cart.</span>
+                </a>
+
+                <p>
+                    Good finds for your everyday.<br>
+                    Thoughtfully picked, happily delivered.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/awantika_khatri09/?hl=en" aria-label="Instagram">ig</a>
+                    <a href="https://www.linkedin.com/in/awantika-khatri-54404a309/" aria-label="l-d">ld</a>
+                    <a href="https://github.com/khatriawantika09" aria-label="g-h">gh</a>
+                    
+
+                </div>
+
+            </div>
+
+            <div class="footer-col">
+
+                <b>Explore</b>
+
+                <a href="#shop">Shop all</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">Our story</a>
+
+            </div>
+
+            <div class="footer-col">
+
+                <b>Customer care</b>
+
+                <a href="#footer">Contact us</a>
+                <a href="#footer">Shipping info</a>
+                <a href="#footer">Returns & exchanges</a>
+
+            </div>
+
+            <div class="footer-col footer-contact">
+
+                <b>Say hello</b>
+
+                <a href="mailto:princesskhatri819@gmail.com">
+                    princesskhatri819@gmail.com
+                </a>
+
+                <span>Monday – Saturday</span>
+                <span>9:00 AM – 6:00 PM</span>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom" id="footer">
+
+            <span>© 2026 NovaCart. Made with care.</span>
+
+            <span>Privacy · Terms · Designed for good finds</span>
+
+        </div>
+
+    </footer>
+
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <aside class="side-drawer" id="cartDrawer" aria-label="Shopping cart">
+
+        <div class="drawer-head">
+
+            <div>
+                <span class="eyebrow">YOUR BAG</span>
+                <h3>
+                    Shopping cart
+                    <span id="drawerCartCount">(0)</span>
+                </h3>
+            </div>
+
+            <button class="close-drawer" data-close aria-label="Close cart">
+                ×
+            </button>
+
+        </div>
+
+        <div class="drawer-body" id="cartItems"></div>
+
+        <div class="drawer-footer" id="cartFooter">
+
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <b id="cartSubtotal">Rs. 0</b>
+            </div>
+
+            <p>Shipping and discounts calculated at checkout.</p>
+
+            <button class="btn btn-primary btn-full" id="checkoutBtn">
+                Continue to checkout <span>→</span>
+            </button>
+
+            <button class="continue-shopping" data-close>
+                Continue shopping
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <aside class="side-drawer" id="wishlistDrawer" aria-label="Wishlist">
+
+        <div class="drawer-head">
+
+            <div>
+                <span class="eyebrow">SAVED FOR LATER</span>
+                <h3>
+                    Your wishlist
+                    <span id="drawerWishCount">(0)</span>
+                </h3>
+            </div>
+
+            <button class="close-drawer" data-close aria-label="Close wishlist">
+                ×
+            </button>
+
+        </div>
+
+        <div class="drawer-body" id="wishlistItems"></div>
+
+    </aside>
+
+
+    <div
+        class="modal"
+        id="accountModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="accountTitle"
+    >
+
+        <button class="modal-close" data-close aria-label="Close">
+            ×
+        </button>
+
+        <span class="eyebrow">WELCOME TO NOVACART</span>
+
+        <h3 id="accountTitle">Hello, lovely.</h3>
+
+        <p class="modal-intro">
+            Sign in to keep your favourite finds close.
+        </p>
+
+        <div class="auth-tabs">
+
+            <button class="auth-tab active" data-auth="login">
+                Login
+            </button>
+
+            <button class="auth-tab" data-auth="signup">
+                Create account
+            </button>
+
+        </div>
+
+        <form id="authForm">
+
+            <label for="authName" id="nameLabel" hidden>
+                Your name
+            </label>
+
+            <input
+                id="authName"
+                type="text"
+                placeholder="Your name"
+                hidden
+            >
+
+            <label for="authEmail">
+                Email address
+            </label>
+
+            <input
+                id="authEmail"
+                type="email"
+                placeholder="you@example.com"
+                required
+            >
+
+            <label for="authPassword">
+                Password
+            </label>
+
+            <input
+                id="authPassword"
+                type="password"
+                placeholder="At least 6 characters"
+                minlength="6"
+                required
+            >
+
+            <button class="btn btn-primary btn-full" type="submit" id="authSubmit">
+                Login <span>→</span>
+            </button>
+
+            <p class="form-message" id="authMessage"></p>
+
+        </form>
+
+        <small class="demo-note">
+            Demo account UI — details are saved only in this browser.
+        </small>
+
+    </div>
+
+
+    <div
+        class="modal checkout-modal"
+        id="checkoutModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="checkoutTitle"
+    >
+
+        <button class="modal-close" data-close aria-label="Close">
+            ×
+        </button>
+
+        <span class="eyebrow">ALMOST YOURS</span>
+
+        <h3 id="checkoutTitle">Complete your order</h3>
+
+        <p class="modal-intro">
+            Add your delivery details. Payment method: Cash on Delivery.
+        </p>
+
+        <form id="checkoutForm" class="checkout-form">
+
+            <label for="customerName">
+                Full name
+            </label>
+
+            <input
+                id="customerName"
+                required
+                placeholder="Your full name"
+            >
+
+            <label for="customerPhone">
+                Phone number
+            </label>
+
+            <input
+                id="customerPhone"
+                type="tel"
+                required
+                placeholder="03XX XXXXXXX"
+            >
+
+            <label for="customerAddress">
+                Delivery address
+            </label>
+
+            <textarea
+                id="customerAddress"
+                required
+                rows="3"
+                placeholder="House, street, area, city"
+            ></textarea>
+
+            <label for="customerCity">
+                City
+            </label>
+
+            <input
+                id="customerCity"
+                required
+                placeholder="Your city"
+            >
+
+            <div class="checkout-total">
+
+                <span>Order total</span>
+                <b id="checkoutTotal">Rs. 0</b>
+
+            </div>
+
+            <button class="btn btn-primary btn-full" type="submit">
+                Place demo order <span>→</span>
+            </button>
+
+            <p class="form-message" id="checkoutMessage"></p>
+
+        </form>
+
+    </div>
+
+
+    <div class="toast" id="toast" role="status"></div>
+
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
